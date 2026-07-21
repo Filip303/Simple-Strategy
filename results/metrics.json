@@ -1,0 +1,56 @@
+{
+  "active": {
+    "annual_return": -0.06691785604688166,
+    "beta": 0.4409161225467715,
+    "correlation": 0.7012327183172858,
+    "information_ratio": -0.5539748885247315,
+    "tracking_error": 0.12079582925696856
+  },
+  "benchmark": {
+    "annual_return_arithmetic": 0.1507737247903122,
+    "annual_volatility": 0.16856676284728467,
+    "cagr": 0.14624989211491912,
+    "calmar": 0.4337539841010164,
+    "max_drawdown": -0.337172446768487,
+    "observations": 3384,
+    "positive_day_rate": 0.5528959810874704,
+    "sharpe": 0.8944451577735267,
+    "total_return": 5.252251206945683
+  },
+  "configuration": {
+    "annualization": 252,
+    "cost_bps": 1.0,
+    "max_leverage": 2.0,
+    "realized_volatility_window": 20,
+    "term_structure_threshold": 1.0,
+    "volatility_target": 0.1
+  },
+  "data_source": "Yahoo Finance adjusted daily closes",
+  "derived_snapshot_sha256": "cfa6168215ec4b2f7f012aeb2ee0d17108eced663d9bcc9ae051b5ed8bd1f998",
+  "requested_end_exclusive": "2026-07-21",
+  "requested_start": "2013-01-01",
+  "sample": {
+    "end": "2026-07-17",
+    "observations": 3384,
+    "start": "2013-02-01"
+  },
+  "schema_version": "simple-strategy-results/v1",
+  "strategy": {
+    "annual_return_arithmetic": 0.08385586874343055,
+    "annual_volatility": 0.10599021055839655,
+    "cagr": 0.08134157778022932,
+    "calmar": 0.4738739768119445,
+    "max_drawdown": -0.17165234167840682,
+    "observations": 3384,
+    "positive_day_rate": 0.5103427895981087,
+    "sharpe": 0.791166168098413,
+    "total_return": 1.8580725945874113
+  },
+  "trading": {
+    "annualized_turnover": 17.145228522467047,
+    "average_exposure": 0.8514183787777587,
+    "maximum_exposure": 2.0,
+    "regime_on_fraction": 0.9264184397163121,
+    "total_modelled_cost": 0.02302359258731289
+  }
+}
